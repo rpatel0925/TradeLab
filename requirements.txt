@@ -1,0 +1,6 @@
+alpaca-py
+numpy
+pandas
+matplotlib
+python-dotenv
+requests

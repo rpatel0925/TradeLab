@@ -1,0 +1,8 @@
+{
+  "risk_mode": "balanced",
+  "max_trades_per_day": 5,
+  "confidence_threshold": 0.65,
+  "jarvis_can_reduce_risk": true,
+  "jarvis_can_increase_risk": false,
+  "requires_approval_for_strategy_changes": true
+}

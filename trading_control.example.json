@@ -1,0 +1,7 @@
+{
+  "new_trades_allowed": false,
+  "pause_requested": false,
+  "emergency_stop": false,
+  "close_all_positions": false,
+  "last_updated_by": "example"
+}
